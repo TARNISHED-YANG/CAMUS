@@ -2,6 +2,8 @@
 
 > **项目说明**　本项目仍在整理中，模型权重将在论文被录用后发布。
 
+[GitHub 主页 · @TARNISHED-YANG](https://github.com/TARNISHED-YANG)
+
 HealBench 是一个面向图像生成与评估的本地 Web 应用，提供文生图对比（LoRA vs. 基座）、图片精选展示以及基于 Reward 模型的打分能力。本文档说明如何配置数据与模型、启动服务并进行回归检查。
 
 > **重要提示**
