@@ -1,0 +1,116 @@
+{
+  "Nature scenery": [
+    "forest",
+    "mountains",
+    "ocean",
+    "lakes rivers",
+    "desert",
+    "polar Arctic Antarctic",
+    "canyon",
+    "island",
+    "beach",
+    "grassland",
+    "flower field",
+    "sea of clouds"
+  ],
+  "Weather atmosphere": [
+    "rainy day",
+    "storm",
+    "snow",
+    "fog",
+    "sunset",
+    "starry sky",
+    "aurora",
+    "lightning"
+  ],
+  "Cozy indoor": [
+    "cafe",
+    "cabin",
+    "library",
+    "rainy window room"
+  ],
+  "Animals": [
+    "cats dogs pets",
+    "marine life fish jellyfish",
+    "wildlife birds tigers elephants",
+    "insects"
+  ],
+  "Study work": [
+    "desk study",
+    "coding environment",
+    "lo-fi study"
+  ],
+  "City slow life": [
+    "city night",
+    "rainy street",
+    "skyscrapers",
+    "subway train"
+  ],
+  "Travel perspective": [
+    "train window",
+    "plane window",
+    "aerial view",
+    "road trip",
+    "hiking"
+  ],
+  "Fire elements": [
+    "fireplace",
+    "campfire",
+    "candle",
+    "stove fire"
+  ],
+  "Visual abstract": [
+    "fluid art",
+    "particle animation",
+    "kaleidoscope"
+  ],
+  "Architecture": [
+    "Eastern temple",
+    "Western church",
+    "aquarium"
+  ],
+  "Season": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "Food slow motion": [
+    "coffee making",
+    "bread baking",
+    "tea ceremony"
+  ],
+  "Handicraft": [
+    "woodworking carving",
+    "pottery",
+    "painting",
+    "calligraphy"
+  ],
+  "Macro nature": [
+    "slow motion water drop",
+    "flower close-up"
+  ],
+  "Surreal space": [
+    "surreal space",
+    "outer space"
+  ],
+  "Universe": [
+    "galaxy",
+    "star timelapse",
+    "planet"
+  ],
+  "Underwater": [
+    "coral reef",
+    "deep sea",
+    "jellyfish swarm",
+    "underwater forest"
+  ],
+  "Slow life": [
+    "daily scenery",
+    "rural life",
+    "seaside life"
+  ],
+  "Others": [
+    "others"
+  ]
+}
